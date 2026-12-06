@@ -21,7 +21,7 @@
     };
   }
   function linkTo(id, query) {
-    const base = portable ? "#/" + id : id + ".html";
+    const base = portable ? "#/" + id : id;
     return query ? base + "?" + query : base;
   }
   function contactLink(slug) {
